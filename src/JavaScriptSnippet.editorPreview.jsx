@@ -1,5 +1,3 @@
-import { createElement } from "react";
-
 export function preview({ jsCode }) {
     return (
         <div className="javascript-snippet-preview">

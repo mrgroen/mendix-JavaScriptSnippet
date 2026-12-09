@@ -1,5 +1,5 @@
 import "./ui/JavaScriptSnippet.css";
-import { createElement, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 export function JavaScriptSnippet({ attributeList, jsCode, ...rest }) {
     const [canRender, setCanRender] = useState(false);
